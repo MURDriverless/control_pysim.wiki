@@ -14,4 +14,4 @@ How these data types interact is as follows:
 In summary, `SLAMData` -> `PlannerData` -> `ActuationData`
 
 ## Interfaces
-In each of the Path Planning and Path Tracking directory, there is an `interface.py` file. These interfaces define the input-output contract for each domain, as outlined in the Description section above. Consequently, it is strongly encouraged to implement these interfaces in planning and tracking algorithms (by inheriting these interfaces as Python does not support interface). 
+In each of the Path Planning and Path Tracking directory, there is an `interface.py` file. These interfaces define what inputs an algorithm expects, and what it should output, as outlined in the Description section above. Thus, it is strongly encouraged to implement these interfaces in any of the planning and tracking algorithms (by inheriting these interfaces as Python does not support interface). 
